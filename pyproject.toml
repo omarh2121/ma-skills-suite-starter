@@ -1,0 +1,21 @@
+[project]
+name = "ma-skills-suite-starter"
+version = "1.0.0"
+description = "Free 2-skill MIT starter from MA Claude Code & Cursor Production Skills Suite — local, offline Python stdlib verification scripts and Agent Skills."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-ra"
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
